@@ -1,4 +1,4 @@
-# 👋 Hi, we are The Rustceeans
+# 👋 Hi, we are HuhDept
 
 An open-source team writing Windows software in Rust. Everyone is welcome, from the first pull request on.
 
