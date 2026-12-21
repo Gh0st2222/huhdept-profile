@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="./assets/huhdept.png" width="100%" alt="HuhDept — a puzzled CRT wearing orange headphones beside two desktop windows">
+  <img src="./assets/banner.png" width="100%" alt="HuhDept — a puzzled CRT wearing orange headphones beside two desktop windows">
 </p>
 
 <p align="center">
   <strong>We build open-source Windows software in Rust.</strong><br>
-  <a href="https://github.com/The-Rustceeans/WinRust#see-it">Screenshots</a> ·
-  <a href="https://github.com/The-Rustceeans/WinRust/releases/latest">Latest release</a> ·
-  <a href="https://github.com/The-Rustceeans/WinRust/blob/main/ROADMAP.md">Roadmap</a> ·
+  <a href="https://github.com/HuhDept/WinRust#see-it">Screenshots</a> ·
+  <a href="https://github.com/HuhDept/WinRust/releases/latest">Latest release</a> ·
+  <a href="https://github.com/HuhDept/WinRust/blob/main/ROADMAP.md">Roadmap</a> ·
   <a href="https://discord.gg/5H4r7kBsxP">Discord</a>
 </p>
 
 ## What we build
 
-### [WinRust](https://github.com/The-Rustceeans/WinRust)  [![Latest release](https://img.shields.io/github/v/release/The-Rustceeans/WinRust?label=release&color=ff7800)](https://github.com/The-Rustceeans/WinRust/releases/latest)
+### [WinRust](https://github.com/HuhDept/WinRust)  [![Latest release](https://img.shields.io/github/v/release/HuhDept/WinRust?label=release&color=ff7800)](https://github.com/HuhDept/WinRust/releases/latest)
 
 Want a different taskbar but like the rest of your desktop? WinRust lets you choose which parts of Windows to replace, from the taskbar and Start menu to File Explorer, file search, and Task Manager. You can also use standalone tools like the disk analyzer and photo viewer.
 
-**Try it for 15 minutes.** Choose **Try for 15 minutes without installing** to preview the taskbar, Start menu, and quick settings. Your Windows taskbar comes back when the preview ends. [Read the installation notes](https://github.com/The-Rustceeans/WinRust#install) before changing your setup.
+**Try it for 15 minutes.** Choose **Try for 15 minutes without installing** to preview the taskbar, Start menu, and quick settings. Your Windows taskbar comes back when the preview ends. [Read the installation notes](https://github.com/HuhDept/WinRust#install) before changing your setup.
 
 ## Join HuhDept
 
@@ -25,14 +25,14 @@ First pull request? Welcome. You can also help by testing a fix, translating a m
 <table>
 <tr>
   <td width="33%" valign="top"><b>1. Say hello</b><br>Tell us what you’d like to work on in <a href="https://discord.gg/5H4r7kBsxP">Discord</a>. We chat in English and Russian.</td>
-  <td width="33%" valign="top"><b>2. Pick a task</b><br>Look for a <a href="https://github.com/The-Rustceeans/WinRust/contribute">good first issue</a> or browse <a href="https://github.com/The-Rustceeans/WinRust/issues">open issues</a> for something you’ve run into yourself.</td>
-  <td width="33%" valign="top"><b>3. Send a PR</b><br>Follow the <a href="https://github.com/The-Rustceeans/WinRust/blob/main/CONTRIBUTING.md">contributor guide</a>, then tell us what changed and how you tested it.</td>
+  <td width="33%" valign="top"><b>2. Pick a task</b><br>Look for a <a href="https://github.com/HuhDept/WinRust/contribute">good first issue</a> or browse <a href="https://github.com/HuhDept/WinRust/issues">open issues</a> for something you’ve run into yourself.</td>
+  <td width="33%" valign="top"><b>3. Send a PR</b><br>Follow the <a href="https://github.com/HuhDept/WinRust/blob/main/CONTRIBUTING.md">contributor guide</a>, then tell us what changed and how you tested it.</td>
 </tr>
 </table>
 
 ## <img src="./assets/confused.png" width="44" alt=""> Had a “huh?” moment?
 
-Did search miss a file you know is there? Did your taskbar move to the wrong monitor? [Tell us what happened](https://github.com/The-Rustceeans/WinRust/issues/new/choose). Include your Windows version, the steps you took, and what you expected to see.
+Did search miss a file you know is there? Did your taskbar move to the wrong monitor? [Tell us what happened](https://github.com/HuhDept/WinRust/issues/new/choose). Include your Windows version, the steps you took, and what you expected to see.
 
 ## Meet the team
 
@@ -47,8 +47,8 @@ Did search miss a file you know is there? Did your taskbar move to the wrong mon
 
 ## 💛 Contributors
 
-When your first commit lands on main, you join [the WinRust contributors](https://github.com/The-Rustceeans/WinRust/graphs/contributors). Our [credits page](https://github.com/The-Rustceeans/WinRust/blob/main/CONTRIBUTORS.md) links people to the changes they made.
+When your first commit lands on main, you join [the WinRust contributors](https://github.com/HuhDept/WinRust/graphs/contributors). Our [credits page](https://github.com/HuhDept/WinRust/blob/main/CONTRIBUTORS.md) links people to the changes they made.
 
-<a href="https://github.com/The-Rustceeans/WinRust/graphs/contributors"><img src="https://contrib.rocks/image?repo=The-Rustceeans/WinRust" alt="WinRust contributors"></a>
+<a href="https://github.com/HuhDept/WinRust/graphs/contributors"><img src="https://contrib.rocks/image?repo=HuhDept/WinRust" alt="WinRust contributors"></a>
 
 Thank you to everyone who writes code, tests builds, translates the interface, and takes the time to report a bug.
