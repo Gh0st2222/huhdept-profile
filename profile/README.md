@@ -10,20 +10,45 @@
   <a href="https://discord.gg/5H4r7kBsxP">Discord</a>
 </p>
 
-## WinRust
+## What we build
 
-Ever wanted a different taskbar but liked the rest of your desktop? [**WinRust**](https://github.com/The-Rustceeans/WinRust) lets you pick which parts of Windows to replace. Start with the taskbar and Start menu, swap out File Explorer, or just use a standalone tool to see what's taking up space on your drive.
+### [WinRust](https://github.com/The-Rustceeans/WinRust)  [![Latest release](https://img.shields.io/github/v/release/The-Rustceeans/WinRust?label=release&color=ff7800)](https://github.com/The-Rustceeans/WinRust/releases/latest)
 
-**Curious how it feels?** Choose **Try for 15 minutes without installing** in the installer to preview the taskbar, Start menu, and quick settings. The Windows taskbar comes back when the preview ends. [Read the installation notes](https://github.com/The-Rustceeans/WinRust#install) before making changes to your desktop.
+Want a different taskbar but like the rest of your desktop? WinRust lets you choose which parts of Windows to replace, from the taskbar and Start menu to File Explorer, file search, and Task Manager. You can also use standalone tools like the disk analyzer and photo viewer.
 
-## <img src="./assets/confused.png" width="44" align="absmiddle" alt=""> Had a “huh?” moment?
+**Try it for 15 minutes.** Choose **Try for 15 minutes without installing** to preview the taskbar, Start menu, and quick settings. Your Windows taskbar comes back when the preview ends. [Read the installation notes](https://github.com/The-Rustceeans/WinRust#install) before changing your setup.
 
-If the taskbar disappears on your second monitor or search misses a file you know is there, we want to hear about it.
+## Join HuhDept
 
-- **Found a bug?** [Check open issues](https://github.com/The-Rustceeans/WinRust/issues) or [file a report](https://github.com/The-Rustceeans/WinRust/issues/new/choose). Include your Windows version, what you tried, and what happened.
-- **Want to contribute?** [Read the contributor guide](https://github.com/The-Rustceeans/WinRust/blob/main/CONTRIBUTING.md). Testing a fix or improving a translation is a good way to start.
-- **Have a question?** [Join us on Discord](https://discord.gg/5H4r7kBsxP). We chat in English and Russian.
+First pull request? Welcome. You can also help by testing a fix, translating a menu, or showing us where you got stuck.
 
----
+<table>
+<tr>
+  <td width="33%" valign="top"><b>1. Say hello</b><br>Tell us what you’d like to work on in <a href="https://discord.gg/5H4r7kBsxP">Discord</a>. We chat in English and Russian.</td>
+  <td width="33%" valign="top"><b>2. Pick a task</b><br>Look for a <a href="https://github.com/The-Rustceeans/WinRust/contribute">good first issue</a> or browse <a href="https://github.com/The-Rustceeans/WinRust/issues">open issues</a> for something you’ve run into yourself.</td>
+  <td width="33%" valign="top"><b>3. Send a PR</b><br>Follow the <a href="https://github.com/The-Rustceeans/WinRust/blob/main/CONTRIBUTING.md">contributor guide</a>, then tell us what changed and how you tested it.</td>
+</tr>
+</table>
 
-**Team** · [Lemxy](https://github.com/Lemxy) (owner) · [Gh0st2222](https://github.com/Gh0st2222) (maintainer) · [Everyone who has contributed to WinRust](https://github.com/The-Rustceeans/WinRust/graphs/contributors)
+## <img src="./assets/confused.png" width="44" alt=""> Had a “huh?” moment?
+
+Did search miss a file you know is there? Did your taskbar move to the wrong monitor? [Tell us what happened](https://github.com/The-Rustceeans/WinRust/issues/new/choose). Include your Windows version, the steps you took, and what you expected to see.
+
+## Meet the team
+
+<table>
+<tr>
+  <td align="center" width="25%"><a href="https://github.com/Lemxy"><img src="https://github.com/Lemxy.png?size=200" width="96" alt="Lemxy"><br><b>Lemxy</b></a><br>Owner</td>
+  <td align="center" width="25%"><a href="https://github.com/Gh0st2222"><img src="https://github.com/Gh0st2222.png?size=200" width="96" alt="Gh0st2222"><br><b>Gh0st2222</b></a><br>Maintainer</td>
+  <td align="center" width="25%"><a href="https://github.com/ValkyrieOS"><img src="https://github.com/ValkyrieOS.png?size=200" width="96" alt="ValkyrieOS"><br><b>ValkyrieOS</b></a><br>Maintainer</td>
+  <td align="center" width="25%"><a href="https://github.com/theguy000"><img src="https://github.com/theguy000.png?size=200" width="96" alt="theguy000"><br><b>theguy000</b></a><br>Developer</td>
+</tr>
+</table>
+
+## 💛 Contributors
+
+When your first commit lands on main, you join [the WinRust contributors](https://github.com/The-Rustceeans/WinRust/graphs/contributors). Our [credits page](https://github.com/The-Rustceeans/WinRust/blob/main/CONTRIBUTORS.md) links people to the changes they made.
+
+<a href="https://github.com/The-Rustceeans/WinRust/graphs/contributors"><img src="https://contrib.rocks/image?repo=The-Rustceeans/WinRust" alt="WinRust contributors"></a>
+
+Thank you to everyone who writes code, tests builds, translates the interface, and takes the time to report a bug.
